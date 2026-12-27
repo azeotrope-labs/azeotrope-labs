@@ -34,4 +34,4 @@ rev       0.0.1-pre
 point     x 0.617   T 323.43 K
 ```
 
-<sub>azeotrope-labs.github.io</sub>
+<sub><a href="https://azeotrope.space">azeotrope.space</a></sub>
